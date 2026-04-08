@@ -1,7 +1,11 @@
+For issue: https://github.com/radhikari89/codex-demo/issues/3
+
 AWS resources used:  
 1. S3  
  - Bucket is kept private   
- - It would be only accessible by CloudFront   
+ - It would be only accessible by CloudFront  
+ - All ui contents put in the root location 
 2. CloudFront   
- - CloudFront endpoint made public   
+ - CloudFront endpoint made public
+ - *Note: Don't confuse Origin Path in origin configuration with Default Root Object (commonly index.html). I learnt it in a hard way after lot of time spent. 'Origin Path' is when you want to put all your UI files in folders/sub-folders.*
 3. Route 53
