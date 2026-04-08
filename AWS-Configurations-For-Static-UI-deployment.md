@@ -1,2 +1,5 @@
-1) Create S3 bucket
-2) Make 
+* Use S3 (private) for storage
+> 
+* Use CloudFront for public access
+* Keep architecture modular for future backend
+* Automate deploy with aws s3 sync
