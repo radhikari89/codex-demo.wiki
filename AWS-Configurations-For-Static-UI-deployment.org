@@ -4,7 +4,8 @@ AWS resources used:
 1. S3  
  - Bucket is kept private   
  - It would be only accessible by CloudFront  
- - All ui contents put in the root location 
+ - All ui contents put in the root location
+ - Make sure disable static web hosting as we will be using cloudFront approach. 
 2. CloudFront   
  - CloudFront endpoint made public
  - *Note: Don't confuse Origin Path in origin configuration with Default Root Object (commonly index.html). I learnt it in a hard way after lot of time spent. 'Origin Path' is when you want to put all your UI files in folders/sub-folders.*
