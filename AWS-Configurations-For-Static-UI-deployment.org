@@ -9,4 +9,5 @@ AWS resources used:
 2. CloudFront   
  - CloudFront endpoint made public
  - *Note: Don't confuse Origin Path in origin configuration with Default Root Object (commonly index.html). I learnt it in a hard way after lot of time spent. 'Origin Path' is when you want to put all your UI files in folders/sub-folders.*
+ - Make sure access with cloudfront distribution end point works. It should display static website normally.
 3. Route 53
