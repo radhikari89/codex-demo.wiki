@@ -14,5 +14,5 @@ AWS resources used:
  - I already had existing hosted zone for 1sky1soul.com (so I don't have steps to do it from scratch at this point)
  - In cloudfront distribution, made an attempt to add alternate domain name (cname) as 1sky1soul.com. It gave me cert issue. So, I have requested for certificate. It's in pending validation status now.
 
-**Some helpful commands for debugging route 53:**
+*Some helpful commands for debugging route 53:*
 - nslookup -type=NS 1sky1soul.com (I used this to find if the domain is active or exists)
