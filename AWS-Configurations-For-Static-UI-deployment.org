@@ -16,3 +16,4 @@ AWS resources used:
 
 *Some helpful commands for debugging route 53:*
 - nslookup -type=NS 1sky1soul.com (I used this to find if the domain is active or exists)
+- nslookup -type=CNAME _abc123.yourdomain.com
